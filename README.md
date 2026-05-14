@@ -40,7 +40,7 @@ Focused on building scalable web applications, intelligent AI systems, and impac
 
 ---
 
-### Badges
+# Badges
 
 <p align="center">
   <a href="https://holopin.io/@sarveshjangam">
@@ -48,15 +48,16 @@ Focused on building scalable web applications, intelligent AI systems, and impac
   </a>
 </p>
 
+---
 
 # Tech Stack
 
 <div align="center">
 
-<table>
-<tr>
+<table border="0">
+<tr border="0">
 
-<td valign="top" width="25%">
+<td valign="top" width="25%" border="0">
 
 ### Languages
 
@@ -67,7 +68,7 @@ Focused on building scalable web applications, intelligent AI systems, and impac
 
 </td>
 
-<td valign="top" width="25%">
+<td valign="top" width="25%" border="0">
 
 ### Frontend & Backend
 
@@ -78,7 +79,7 @@ Focused on building scalable web applications, intelligent AI systems, and impac
 
 </td>
 
-<td valign="top" width="25%">
+<td valign="top" width="25%" border="0">
 
 ### Databases & Tools
 
@@ -89,7 +90,7 @@ Focused on building scalable web applications, intelligent AI systems, and impac
 
 </td>
 
-<td valign="top" width="25%">
+<td valign="top" width="25%" border="0">
 
 ### AI / ML
 
@@ -106,6 +107,8 @@ Focused on building scalable web applications, intelligent AI systems, and impac
 
 </div>
 
+---
+
 # Connect With Me
 
 <p align="left">
@@ -116,3 +119,4 @@ Focused on building scalable web applications, intelligent AI systems, and impac
   <a href="mailto:sarveshjangam123@gmail.com" target="_blank">
     <img src="https://skillicons.dev/icons?i=gmail" width="45" />
   </a>
+</p>
