@@ -116,6 +116,8 @@ Focused on building scalable web applications, intelligent AI systems, and impac
     <img src="https://skillicons.dev/icons?i=linkedin" width="45" />
   </a>
 
+  &nbsp;&nbsp;&nbsp;
+
   <a href="mailto:sarveshjangam123@gmail.com" target="_blank">
     <img src="https://skillicons.dev/icons?i=gmail" width="45" />
   </a>
